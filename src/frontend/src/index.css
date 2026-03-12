@@ -1,0 +1,129 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Background & surface */
+    --background: 0.98 0.003 280;
+    --foreground: 0.15 0.02 280;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 280;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 280;
+
+    /* Primary - vibrant indigo */
+    --primary: 0.52 0.22 274;
+    --primary-foreground: 0.99 0 0;
+
+    /* Secondary - soft violet */
+    --secondary: 0.93 0.04 280;
+    --secondary-foreground: 0.35 0.15 274;
+
+    /* Muted */
+    --muted: 0.95 0.01 280;
+    --muted-foreground: 0.55 0.04 280;
+
+    /* Accent - bright violet */
+    --accent: 0.9 0.06 280;
+    --accent-foreground: 0.35 0.15 274;
+
+    /* Destructive - red */
+    --destructive: 0.57 0.22 25;
+    --destructive-foreground: 0.99 0 0;
+
+    /* Borders & inputs */
+    --border: 0.88 0.03 280;
+    --input: 0.9 0.03 280;
+    --ring: 0.52 0.22 274;
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    /* Charts */
+    --chart-1: 0.52 0.22 274;
+    --chart-2: 0.62 0.2 160;
+    --chart-3: 0.7 0.19 55;
+    --chart-4: 0.6 0.2 30;
+    --chart-5: 0.55 0.2 320;
+
+    /* Sidebar */
+    --sidebar: 0.97 0.01 280;
+    --sidebar-foreground: 0.15 0.02 280;
+    --sidebar-primary: 0.52 0.22 274;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.92 0.05 280;
+    --sidebar-accent-foreground: 0.35 0.15 274;
+    --sidebar-border: 0.88 0.03 280;
+    --sidebar-ring: 0.52 0.22 274;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .subject-math {
+    @apply bg-blue-100 text-blue-700 border-blue-200;
+  }
+  .subject-science {
+    @apply bg-green-100 text-green-700 border-green-200;
+  }
+  .subject-english {
+    @apply bg-yellow-100 text-yellow-700 border-yellow-200;
+  }
+  .subject-social {
+    @apply bg-orange-100 text-orange-700 border-orange-200;
+  }
+  .subject-hindi {
+    @apply bg-pink-100 text-pink-700 border-pink-200;
+  }
+  .subject-other {
+    @apply bg-purple-100 text-purple-700 border-purple-200;
+  }
+
+  .gradient-hero {
+    background: linear-gradient(
+      135deg,
+      oklch(0.52 0.22 274) 0%,
+      oklch(0.55 0.2 310) 50%,
+      oklch(0.6 0.18 240) 100%
+    );
+  }
+
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-sm;
+  }
+}
